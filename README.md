@@ -8,7 +8,7 @@
 
 ## 起動方法
 
-Docker Desktopを起動してから、次のコマンドを1つずつ打ちます。Laravel応用講座の環境（`laravel_application_ai`）が動いている場合は、同じポート番号を使うので、先にそちらを `docker compose stop` で止めてください。
+Docker Desktopを起動してから、次のコマンドを1つずつ打ちます。Laravel講座の環境（`laravel_application_ai`）が動いている場合は、同じポート番号を使うので、先にそちらを `docker compose stop` で止めてください。
 
 ```
 git clone https://github.com/yukihiroLaravel/joint_develop_ai.git
