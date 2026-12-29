@@ -1,6 +1,6 @@
 # joint_develop_ai
 
-チーム開発（共同開発）用のリポジトリです。チームのメンバーで分担して、投稿アプリ「Topic Posts」を作ります。
+チーム開発（共同開発）用のリポジトリです。チームのメンバーで分担して、投稿アプリ「Topic Posts」を作ります。まずはお手本アプリと同じ機能を目指し、そのあとはチームで決めたお題に合わせて、見た目や機能を自由に広げていきます。
 
 - Laravel 13 / PHP 8.4 / MySQL 8.4
 - Dockerで動きます（パソコンにPHPを入れる必要はありません）
@@ -34,7 +34,7 @@ APP_PORT=18080 ADMINER_PORT=18088 docker compose up -d
 | ブランチ | 役割 | 例 |
 |---|---|---|
 | `main` | 開発の出発点。直接pushしない・プルリクエストも出さない | `main` |
-| `develop_○○○` | チームのブランチ。**プルリクエストの出し先** | `develop_shimotsuki_hor` |
+| `develop_○○○` | チームのブランチ。**プルリクエストの出し先** | `develop_shiwasu_hor` |
 | `feature/名前/機能名` | 1人が1つの機能を作るブランチ | `feature/yukihiro/user_register` |
 
 `develop_○○○` の ○○○ は「開始した月_その年の干支」です。同時に2チーム以上あるときは `develop_a_○○○`・`develop_b_○○○` のように、チーム名が入ります。
