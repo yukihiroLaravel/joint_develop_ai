@@ -47,7 +47,7 @@ git pull origin develop_○○○
 git checkout -b feature/名前/機能名
 （コードを書く・動作確認する）
 git add ファイル名
-git commit -m "#issue番号 機能名"
+git commit -m "機能名"
 git push origin feature/名前/機能名
 ```
 
